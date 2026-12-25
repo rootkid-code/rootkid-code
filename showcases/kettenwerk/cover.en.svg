@@ -1,1 +1,331 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="266" viewBox="0 0 1120 266" font-family="Arial, sans-serif"><title>Kettenwerk · From a rubbing brake to a work order</title><defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#bdf35c" opacity=".14"/></pattern></defs><rect width="1120" height="266" fill="#142621" rx="24"/><rect width="1120" height="266" fill="url(#grid)" rx="24"/><text x="50" y="60" font-size="20" fill="#bdf35c" font-weight="700">01   /   WORKSHOP OS</text><text x="47" y="150" font-size="76" fill="#fff" font-weight="700">Kettenwerk</text><text x="50" y="209" font-size="29" fill="#e1e6ef" font-weight="400">From a rubbing brake to a work order</text><g transform="rotate(-32 863 133)" fill="none" stroke="#bdf35c" stroke-width="16"><rect x="708" y="82" width="184" height="102" rx="51"/><rect x="838" y="82" width="184" height="102" rx="51"/><path d="M786 133h158" stroke="#fff" stroke-linecap="round"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="240" viewBox="0 0 1120 240" font-family="Arial, sans-serif"><title>Kettenwerk · Case study</title><rect x="0" y="0" width="1120" height="240" rx="14" fill="#121110"/><g transform="translate(40 24) scale(0.84)">
+  <defs
+     id="defs34" />
+  <title
+     id="title1">KETTENWERK Masterlink horizontal dark</title>
+  <g
+     transform="translate(24 15) scale(1.38)"
+     id="g33">
+    <g
+       transform="translate(29.00 19.00) rotate(90.00)"
+       id="g4">
+      <path
+         d="M 0 -9.25 C 3.64 -9.25 7.54 -5.74 13.00 -5.74 C 18.46 -5.74 22.36 -9.25 26.00 -9.25 A 9.25 9.25 0 0 1 26.00 9.25 C 22.36 9.25 18.46 5.74 13.00 5.74 C 7.54 5.74 3.64 9.25 0 9.25 A 9.25 9.25 0 0 1 0 -9.25 Z"
+         fill="#ECE8DF"
+         stroke="#121110"
+         stroke-width="1.1"
+         id="path1" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle1" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle2" />
+      <circle
+         cx="26.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle3" />
+      <circle
+         cx="26.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle4" />
+    </g>
+    <g
+       transform="translate(29.00 45.00) rotate(90.00)"
+       id="g8">
+      <path
+         d="M 0 -9.25 C 3.64 -9.25 7.54 -5.74 13.00 -5.74 C 18.46 -5.74 22.36 -9.25 26.00 -9.25 A 9.25 9.25 0 0 1 26.00 9.25 C 22.36 9.25 18.46 5.74 13.00 5.74 C 7.54 5.74 3.64 9.25 0 9.25 A 9.25 9.25 0 0 1 0 -9.25 Z"
+         fill="#ECE8DF"
+         stroke="#121110"
+         stroke-width="1.1"
+         id="path4" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle5" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle6" />
+      <circle
+         cx="26.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle7" />
+      <circle
+         cx="26.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle8" />
+    </g>
+    <g
+       transform="translate(29.00 71.00) rotate(90.00)"
+       id="g12">
+      <path
+         d="M 0 -9.25 C 3.64 -9.25 7.54 -5.74 13.00 -5.74 C 18.46 -5.74 22.36 -9.25 26.00 -9.25 A 9.25 9.25 0 0 1 26.00 9.25 C 22.36 9.25 18.46 5.74 13.00 5.74 C 7.54 5.74 3.64 9.25 0 9.25 A 9.25 9.25 0 0 1 0 -9.25 Z"
+         fill="#ECE8DF"
+         stroke="#121110"
+         stroke-width="1.1"
+         id="path8" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle9" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle10" />
+      <circle
+         cx="26.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle11" />
+      <circle
+         cx="26.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle12" />
+    </g>
+    <g
+       transform="translate(54.00 61.00) rotate(-47.86)"
+       id="g16">
+      <path
+         d="M 0 -9.25 C 3.96 -9.25 8.21 -5.74 14.16 -5.74 C 20.11 -5.74 24.35 -9.25 28.32 -9.25 A 9.25 9.25 0 0 1 28.32 9.25 C 24.35 9.25 20.11 5.74 14.16 5.74 C 8.21 5.74 3.96 9.25 0 9.25 A 9.25 9.25 0 0 1 0 -9.25 Z"
+         fill="#ECE8DF"
+         stroke="#121110"
+         stroke-width="1.1"
+         id="path12" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle13" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle14" />
+      <circle
+         cx="28.32"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle15" />
+      <circle
+         cx="28.32"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle16" />
+    </g>
+    <g
+       transform="translate(73.00 40.00) rotate(-47.73)"
+       id="g20">
+      <path
+         d="M 0 -9.25 C 4.16 -9.25 8.62 -5.74 14.87 -5.74 C 21.11 -5.74 25.57 -9.25 29.73 -9.25 A 9.25 9.25 0 0 1 29.73 9.25 C 25.57 9.25 21.11 5.74 14.87 5.74 C 8.62 5.74 4.16 9.25 0 9.25 A 9.25 9.25 0 0 1 0 -9.25 Z"
+         fill="#ECE8DF"
+         stroke="#121110"
+         stroke-width="1.1"
+         id="path16" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle17" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle18" />
+      <circle
+         cx="29.73"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle19" />
+      <circle
+         cx="29.73"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle20" />
+    </g>
+    <g
+       transform="translate(54.00 61.00) rotate(47.73)"
+       id="g24">
+      <path
+         d="M 0 -9.25 C 4.16 -9.25 8.62 -5.74 14.87 -5.74 C 21.11 -5.74 25.57 -9.25 29.73 -9.25 A 9.25 9.25 0 0 1 29.73 9.25 C 25.57 9.25 21.11 5.74 14.87 5.74 C 8.62 5.74 4.16 9.25 0 9.25 A 9.25 9.25 0 0 1 0 -9.25 Z"
+         fill="#ECE8DF"
+         stroke="#121110"
+         stroke-width="1.1"
+         id="path20" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle21" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle22" />
+      <circle
+         cx="29.73"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle23" />
+      <circle
+         cx="29.73"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle24" />
+    </g>
+    <g
+       transform="translate(74.00 83.00) rotate(46.40)"
+       id="g28">
+      <path
+         d="M 0 -9.25 C 4.06 -9.25 8.41 -5.74 14.50 -5.74 C 20.59 -5.74 24.94 -9.25 29.00 -9.25 A 9.25 9.25 0 0 1 29.00 9.25 C 24.94 9.25 20.59 5.74 14.50 5.74 C 8.41 5.74 4.06 9.25 0 9.25 A 9.25 9.25 0 0 1 0 -9.25 Z"
+         fill="#ECE8DF"
+         stroke="#121110"
+         stroke-width="1.1"
+         id="path24" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle25" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle26" />
+      <circle
+         cx="29.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle27" />
+      <circle
+         cx="29.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#ECE8DF"
+         stroke-width=".66"
+         id="circle28" />
+    </g>
+    <g
+       transform="translate(29.00 71.00) rotate(-21.80)"
+       id="g32">
+      <path
+         d="M 0 -9.25 C 3.77 -9.25 7.81 -5.74 13.46 -5.74 C 19.12 -5.74 23.16 -9.25 26.93 -9.25 A 9.25 9.25 0 0 1 26.93 9.25 C 23.16 9.25 19.12 5.74 13.46 5.74 C 7.81 5.74 3.77 9.25 0 9.25 A 9.25 9.25 0 0 1 0 -9.25 Z"
+         fill="#E8452C"
+         stroke="#121110"
+         stroke-width="1.1"
+         id="path28" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle29" />
+      <circle
+         cx="0.00"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#E8452C"
+         stroke-width=".66"
+         id="circle30" />
+      <circle
+         cx="26.93"
+         cy="0"
+         r="4.75"
+         fill="#121110"
+         id="circle31" />
+      <circle
+         cx="26.93"
+         cy="0"
+         r="3.05"
+         fill="#121110"
+         stroke="#E8452C"
+         stroke-width=".66"
+         id="circle32" />
+    </g>
+  </g>
+  <g
+     transform="translate(207 0) scale(.76 1)"
+     id="g34">
+    <path
+       d="m 4.375,154 h 22.75 V 135.07812 L 37.023437,122.9375 55.617187,154 h 26.03125 l -29.96875,-46.48437 28.4375,-35.000005 H 53.8125 L 37.625,93.460937 c -3.5,4.539063 -7,9.023443 -10.5,13.562503 V 72.515625 H 4.375 Z m 77.648437,0 h 63.109373 v -19.25 h -40.35937 v -12.14062 h 37.24218 V 104.01563 H 104.77344 V 91.765625 h 40.35937 v -19.25 H 82.023437 Z M 146.60156,91.765625 h 23.1875 V 154 h 22.75 V 91.765625 h 23.1875 v -19.25 h -69.125 z m 69.5,0 h 23.1875 V 154 h 22.75 V 91.765625 h 23.1875 v -19.25 h -69.125 z M 287.78906,154 h 63.10938 v -19.25 h -40.35938 v -12.14062 h 37.24219 V 104.01563 H 310.53906 V 91.765625 h 40.35938 v -19.25 h -63.10938 z m 66.76563,0 h 22.75 v -29.75 c 0,-3.28125 0,-9.67969 -0.27344,-17.00781 3.82812,7.05469 7.4375,13.34375 9.73437,17.00781 L 405.30469,154 h 23.1875 V 72.515625 h -22.75 V 102.375 c 0,3.88281 0.0547,10.5 0.27343,17.11719 -3.17187,-5.85156 -6.50781,-11.92188 -8.42187,-14.98438 L 377.74219,72.515625 h -23.1875 z m 95.91406,0 h 24.99219 l 9.24218,-37.625 c 0.71094,-2.84375 1.36719,-6.28906 2.24219,-10.55469 0.875,4.26563 1.53125,7.71094 2.24219,10.55469 L 498.42969,154 h 24.99218 l 21.60157,-81.484375 h -24.71875 l -6.5625,31.609375 c -1.47657,7.10938 -2.78907,14.21875 -4.04688,21.32813 -1.42187,-7.10938 -2.84375,-14.21875 -4.48437,-21.32813 L 497.99219,72.515625 H 475.89844 L 468.67969,104.125 c -1.64063,7.16406 -3.11719,14.32813 -4.48438,21.49219 -1.3125,-7.16406 -2.625,-14.32813 -4.10156,-21.49219 l -6.50781,-31.609375 h -24.71875 z m 94.92969,0 h 63.10937 v -19.25 h -40.35937 v -12.14062 h 37.24218 V 104.01563 H 568.14844 V 91.765625 h 40.35937 v -19.25 h -63.10937 z m 66.76562,0 h 22.75 v -25.48438 h 10.17188 L 657.28125,154 h 23.67969 l -14.92969,-30.40625 c 7.92969,-4.70312 12.41406,-12.52344 12.41406,-22.64062 0,-17.445318 -12.19531,-28.437505 -31.66406,-28.437505 h -34.61719 z m 22.75,-43.09375 V 91 h 10.17188 c 6.83593,0 11.15625,3.992187 11.15625,9.95313 0,5.96093 -4.32032,9.95312 -11.15625,9.95312 z M 682.70312,154 h 22.75 V 135.07812 L 715.35156,122.9375 733.94531,154 h 26.03125 l -29.96875,-46.48437 28.4375,-35.000005 h -26.30469 l -16.1875,20.945312 c -3.5,4.539063 -7,9.023443 -10.5,13.562503 V 72.515625 h -22.75 z"
+       id="text33"
+       style="font-weight:900;font-size:112px;font-family:'Inter Display';letter-spacing:-4px;fill:#ece8df"
+       aria-label="KETTENWERK" />
+  </g>
+  <rect
+     x="207"
+     y="183"
+     width="53"
+     height="4"
+     fill="#E8452C"
+     id="rect34" />
+
+</g><rect x="940" y="0" width="180" height="240" rx="0" fill="#E8452C"/><text x="969" y="110" font-size="84" fill="#121110" font-weight="900">01</text><text x="970" y="155" font-size="24" fill="#121110" font-weight="600">SERVICE</text><text x="72" y="210" font-size="21" fill="#ece8df" font-weight="600">WORKSHOP   /   INTAKE AND HANDOVER</text></svg>

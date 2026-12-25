@@ -23,23 +23,23 @@ I come from retail and bicycle workshops. I’ve seen how one missing detail can
 
 Three personal projects, three decisions. Open a cover to explore its architecture and design checks.
 
-[![Kettenwerk](../showcases/kettenwerk/cover.en.svg)](../showcases/kettenwerk/README.en.md)
+[![Kettenwerk](../showcases/kettenwerk/cover.en.svg)](https://github.com/rootkid-code/kettenwerk-showcase/blob/main/README.en.md)
 
 A preferred date is only a request. See how Ketty prepares intake and the workshop takes over.
 
-[**Kettenwerk · Read case study →**](../showcases/kettenwerk/README.en.md)　·　[Architecture](../showcases/kettenwerk/architecture.en.svg)
+[**Kettenwerk · Read case study →**](https://github.com/rootkid-code/kettenwerk-showcase/blob/main/README.en.md)　·　[Architecture](https://github.com/rootkid-code/kettenwerk-showcase/blob/main/architecture.en.svg)
 
-[![RepoPilot](../showcases/repopilot/cover.en.svg)](../showcases/repopilot/README.en.md)
+[![RepoPilot](../showcases/repopilot/cover.en.svg)](https://github.com/rootkid-code/repopilot-showcase/blob/main/README.en.md)
 
 A single click can change local work. See how a Git action becomes understandable before approval.
 
-[**RepoPilot · Read case study →**](../showcases/repopilot/README.en.md)　·　[Architecture](../showcases/repopilot/architecture.en.svg)
+[**RepoPilot · Read case study →**](https://github.com/rootkid-code/repopilot-showcase/blob/main/README.en.md)　·　[Architecture](https://github.com/rootkid-code/repopilot-showcase/blob/main/architecture.en.svg)
 
-[![Kariluma](../showcases/kariluma/cover.en.svg)](../showcases/kariluma/README.en.md)
+[![Kariluma](../showcases/kariluma/cover.en.svg)](https://github.com/rootkid-code/kariluma-showcase/blob/main/README.en.md)
 
 Pixel Perfect · How a job description becomes a draft without inventing qualifications.
 
-[**Kariluma · Read case study →**](../showcases/kariluma/README.en.md)　·　[Architecture](../showcases/kariluma/architecture.en.svg)
+[**Kariluma · Read case study →**](https://github.com/rootkid-code/kariluma-showcase/blob/main/README.en.md)　·　[Architecture](https://github.com/rootkid-code/kariluma-showcase/blob/main/architecture.en.svg)
 
 ## Beta projects
 

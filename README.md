@@ -23,23 +23,23 @@ Ich komme aus dem Handel und der Fahrradwerkstatt. Dort habe ich erlebt, wie sch
 
 Drei Eigenprojekte, drei Entscheidungen. Die Titelgrafiken führen zu den vollständigen Fallstudien mit Architektur und Prüffällen.
 
-[![Kettenwerk](showcases/kettenwerk/cover.de.svg)](showcases/kettenwerk/README.md)
+[![Kettenwerk](showcases/kettenwerk/cover.de.svg)](https://github.com/rootkid-code/kettenwerk-showcase)
 
-Ein Terminwunsch ist noch keine Buchung. Wie Ketty eine Anfrage vorbereitet und die Werkstatt den Auftrag übernimmt.
+**„Geht Freitag?“** Diese Frage kenne ich aus der Werkstatt. Ketty sortiert die Anfrage, das Team prüft Kapazität und Befund.
 
-[**Kettenwerk · Fallstudie lesen →**](showcases/kettenwerk/README.md)　·　[Architektur](showcases/kettenwerk/architecture.de.svg)
+[**Kettenwerk · Fallstudie lesen →**](https://github.com/rootkid-code/kettenwerk-showcase)　·　[Architektur](https://github.com/rootkid-code/kettenwerk-showcase/blob/main/architecture.de.svg)
 
-[![RepoPilot](showcases/repopilot/cover.de.svg)](showcases/repopilot/README.md)
+[![RepoPilot](showcases/repopilot/cover.de.svg)](https://github.com/rootkid-code/repopilot-showcase)
 
-Ein Klick kann lokale Arbeit verändern. Wie ich die Folgen einer Git-Aktion vor der Freigabe sichtbar mache.
+**Zwei Ansichten für dieselbe Git-Aktion.** RepoPilot erklärt, was ein Git-Befehl verändert. Wer genauer hinsehen will, kann die Details vor der Freigabe prüfen.
 
-[**RepoPilot · Fallstudie lesen →**](showcases/repopilot/README.md)　·　[Architektur](showcases/repopilot/architecture.de.svg)
+[**RepoPilot · Fallstudie lesen →**](https://github.com/rootkid-code/repopilot-showcase)　·　[Architektur](https://github.com/rootkid-code/repopilot-showcase/blob/main/architecture.de.svg)
 
-[![Kariluma](showcases/kariluma/cover.de.svg)](showcases/kariluma/README.md)
+[![Kariluma](showcases/kariluma/cover.de.svg)](https://github.com/rootkid-code/kariluma-showcase)
 
-Pixel Perfect · Wie aus einem Stellenprofil ein Anschreiben entsteht, ohne dass die KI Qualifikationen hinzudichtet.
+**Ein Wort verändert die Aussage.** Wer Berichte erstellt hat, hat sie womöglich nie automatisiert. Bei Kariluma zeige ich, wann die KI nachfragen soll.
 
-[**Kariluma · Fallstudie lesen →**](showcases/kariluma/README.md)　·　[Architektur](showcases/kariluma/architecture.de.svg)
+[**Kariluma · Fallstudie lesen →**](https://github.com/rootkid-code/kariluma-showcase)　·　[Architektur](https://github.com/rootkid-code/kariluma-showcase/blob/main/architecture.de.svg)
 
 ## Beta-Projekte
 
